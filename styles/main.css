@@ -96,6 +96,7 @@ dialog.gal{--gw:min(100%,calc((88vh - 290px)*1.3333))}
 /* ===== 下載 PDF 按鈕與彈窗 ===== */
 .btn.pdf{display:inline-flex;align-items:center;gap:8px;background:#fff;border-color:#fff;color:var(--navy)!important;padding:11px 22px}
 .btn.pdf:hover,.btn.pdf:focus-visible,.btn.pdf:active{background:var(--gold);border-color:var(--gold);color:#16263F!important}
+.btn.pdf svg,.pdf-nav svg{color:inherit;flex:none}
 .pdf-nav{display:none}
 @media(max-width:760px){.pdf-nav{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:10px 0 6px;padding:12px;border-radius:8px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font-weight:500}.pdf-nav:hover,.pdf-nav:focus-visible{background:var(--gold);border-color:var(--gold);color:#16263F}nav:has(.pdf-nav){padding-bottom:14px}}
 #pdfdlg{width:min(520px,calc(100% - 32px))}
