@@ -91,3 +91,28 @@ dialog.gal{--gw:min(100%,calc((88vh - 290px)*1.3333))}
 .lead:empty{display:none}
 /* 小螢幕（約 360px 寬的手機）：標題第二行 17 字維持單行，避免孤字 */
 @media(max-width:380px){.hero h1{font-size:18px}}
+
+
+/* ===== 下載 PDF 按鈕與彈窗 ===== */
+.btn.pdf{display:inline-flex;align-items:center;gap:8px;background:#fff;border-color:#fff;color:var(--navy)!important;padding:11px 22px}
+.btn.pdf:hover,.btn.pdf:focus-visible,.btn.pdf:active{background:var(--gold);border-color:var(--gold);color:#16263F!important}
+.pdf-nav{display:none}
+@media(max-width:760px){.pdf-nav{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:10px 0 6px;padding:12px;border-radius:8px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font-weight:500}.pdf-nav:hover,.pdf-nav:focus-visible{background:var(--gold);border-color:var(--gold);color:#16263F}nav:has(.pdf-nav){padding-bottom:14px}}
+#pdfdlg{width:min(520px,calc(100% - 32px))}
+#pdfdlg h2{font-size:22px;margin:0 0 8px;padding-right:40px}
+#pdfdlg p{margin:0 0 16px;line-height:1.8}
+#pdf-x{position:absolute;top:10px;right:14px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(36,86,164,.08);color:var(--navy);font-size:24px;line-height:1;display:grid;place-items:center;transition:background-color .2s,color .2s}
+#pdf-x:hover,#pdf-x:focus-visible{background:var(--gold);color:#16263F}
+#pdf-form label:not(.chk){display:block;font-size:14px;font-weight:500;color:var(--ink);margin-top:12px}
+#pdf-form label span{font-weight:400;color:var(--txt)}
+#pdf-form input[type=text]{display:block;width:100%;margin-top:4px;padding:9px 12px;border:1px solid #c9d3df;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
+#pdf-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#pdf-form .chk{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.6;margin:14px 0 4px}
+#pdf-form .chk input{margin-top:5px;flex:none}
+#pdf-msg{min-height:1.4em;font-size:14px;color:var(--navy);margin:12px 0 4px!important}
+#pdf-msg.err{color:#9B1C1C}
+.pdf-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.pdf-go{flex:1;background:var(--navy);border-color:var(--navy);color:#fff!important}
+.pdf-go:hover,.pdf-go:focus-visible{background:var(--gold);border-color:var(--gold);color:#16263F!important}
+.pdf-go:disabled{opacity:.6;cursor:wait}
+.pdf-close{border-color:#c9d3df;color:var(--ink)}
